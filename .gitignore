@@ -1,0 +1,27 @@
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.backup
+*.tfplan
+crash.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Secrets / outputs
+*.pem
+*.key
+.env
+.env.*
+findings.json
+violations.json
+anomalies.json
+cost_anomalies.json
+bucket_findings.json
+scanner.zip
+
